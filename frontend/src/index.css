@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #FAF5EC;
+    color: #2E2017;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+}
+
+.pickle-card-hover {
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.pickle-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px -12px rgba(46, 32, 23, 0.16);
+}

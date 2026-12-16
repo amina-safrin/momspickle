@@ -1,0 +1,14 @@
+{
+  "name": "homemade-pickle-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Multi-Vendor Homemade Pickle Marketplace",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:ai": "cd ai-service && python -m uvicorn app.main:app --host 0.0.0.0 --port 8001 --reload",
+    "build:frontend": "cd frontend && npm run build"
+  }
+}

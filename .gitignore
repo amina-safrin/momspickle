@@ -1,0 +1,25 @@
+# Environment variables & secrets (NEVER commit .env)
+.env
+.env.*
+!.env.example
+
+# Node dependencies & builds
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# User-uploaded images (keep seed illustrations)
+backend/uploads/*
+!backend/uploads/seed/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
